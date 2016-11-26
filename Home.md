@@ -1,1 +1,1 @@
-Схема![](https://yadi.sk/i/lJKqepcNzYitN)
+![](https://yadi.sk/i/lJKqepcNzYitN)
