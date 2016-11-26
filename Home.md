@@ -1,1 +1,1 @@
-![](https://yadi.sk/i/lJKqepcNzYitN)
+![ваы](https://yadi.sk/i/lJKqepcNzYitN)
